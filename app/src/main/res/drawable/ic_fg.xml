@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- barras de ecualizador -->
+    <path android:fillColor="#A78BFA" android:pathData="M32,58 h7 v18 h-7 z" />
+    <path android:fillColor="#A78BFA" android:pathData="M43,44 h7 v32 h-7 z" />
+    <path android:fillColor="#22D3EE" android:pathData="M54,34 h7 v42 h-7 z" />
+    <path android:fillColor="#A78BFA" android:pathData="M65,48 h7 v28 h-7 z" />
+    <path android:fillColor="#A78BFA" android:pathData="M76,62 h7 v14 h-7 z" />
+</vector>
